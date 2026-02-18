@@ -1,0 +1,10 @@
+## Visual Studio / .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.vspscc
+.vs/
+packages/
+App.config
